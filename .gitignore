@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Databases
+*.db
+
+# Frontend build files
+dist/
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# Uploads
+uploads/
+
+# IDE files
+.vscode/
+.idea/
+node_modules/
+dist/
+.venv/
+.env
+__pycache__/
+*.pyc
+*.db
+logs/
+uploads/
+EOF
